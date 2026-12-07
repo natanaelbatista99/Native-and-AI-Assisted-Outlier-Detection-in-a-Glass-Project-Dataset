@@ -1,0 +1,34 @@
+# Dados (arquivos grandes; o GitHub recusa arquivos acima de 100 MB)
+/data/
+
+# Resultados gerados pelos notebooks (tabelas, figuras, CSVs)
+/results/
+
+# Saídas geradas em qualquer pasta
+*.csv
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.parquet
+catboost_info/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Arquivos internos do manuscrito e da revisão
+/Revisao_Final_LaTeX.md
+/Texto_Final_LaTeX.md
+/parecer_revisores.md
+/Plano_Revisores.md
+
+# Configurações locais
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
